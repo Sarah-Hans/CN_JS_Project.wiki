@@ -29,6 +29,8 @@ Dossier racine projet :
 
 Création de la maquette du site avec l'outil Whimsical:
 
+[Lien vers la maquette de la page d'accueil](https://whimsical.com/blh-home-desktop-iphone-ELqG51QVCA7VgLNrFrqTk7)
+
 ### Page d'accueil
 
 ### Page Galerie
