@@ -3,6 +3,12 @@
 Site en HTML / CSS et JavaScript (+jQuery) réalisé dans le cadre de la formation du Campus Numérique in The Alps.
 Ce site abordera le thème de l'élevage de chats avec des articles, des infos sur le British Longhair en particulier, une galerie photos, un annuaire des élevages de British Longhair en France, Belgique et Suisse.
 
+## Gestion des commits
+
+Au moins un commit par issue avec le numéro de l'issue
+
+Exemple structure commit : "#1 : feat Slider - tache 1 du slide"
+
 ## Structure du site 
 
 ### Structure de fichiers
