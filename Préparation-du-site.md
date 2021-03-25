@@ -5,7 +5,19 @@ Ce site abordera le thème de l'élevage de chats avec des articles, des infos s
 
 ## Maquette du site
 
+Création de la maquette du site avec l'outil Whimsical:
 
+### Page d'accueil
+
+### Page Galerie
+
+### Page catégorie d'articles
+
+### Page article
+
+### Page Jeux
+
+### Page Contact
 
 ## Fonctionnalités JS
 
